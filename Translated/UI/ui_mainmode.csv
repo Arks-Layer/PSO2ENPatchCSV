@@ -8963,7 +8963,7 @@ Window_FasttravelTerminal_8_5#0,"""กรอง Room ที่มีเพื่
 Window_FasttravelTerminal_8_6#0,"""กรอง Room ที่มีสมาชิกทีม"""
 Window_FasttravelTerminal_8_7#0,"""เปิด"""
 Window_FasttravelTerminal_8_8#0,"""ปิด"""
-Window_FasttravelTerminal_8_9#0,"""$(0)：$(1)"""
+Window_FasttravelTerminal_8_9#0,"""$(0):$(1)"""
 Window_FasttravelTerminal_8_10#0,"""<red>มากกว่า 3 ชั่วโมง<c>"""
 Window_FasttravelTerminal_8_13#0,"""พื้นที่"""
 Window_FasttravelTerminal_8_14#0,"""พลังรบที่แนะนำ"""
