@@ -1,6 +1,6 @@
 IncidentName#0,"""리리파족에게 보내는 전언"""
-TrialBeginMsg#0,"""로비 액션으로 리리파족의 전언을 전하라!"""
-TrialAbstract#0,"""로비 액션으로 리리파족의 전언을 전하라!"""
+TrialBeginMsg#0,"""로비 액션으로 리리파족의 전언을<br>전하라!"""
+TrialAbstract#0,"""로비 액션으로 리리파족의 전언을<br>전하라!"""
 ToastOnEnableGestureRange#0,"""로비 액션을 사용해 전언을 전하라!"""
 NpcComOnBegin#0,"""어라?\u3000리리파족이 전언을<br>부탁하려는 모양이에요.<br>무엇을 전하고 싶은 걸까요...?"""
 NpcComOnSuccess#0,"""/face2 전언이 전해진 모양이에요!<br>휴, 이걸로 리리파족과도<br>친해진 느낌이네요!"""

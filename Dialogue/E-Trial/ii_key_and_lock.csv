@@ -1,6 +1,6 @@
 IncidentName#0,"""장벽 해제"""
 LogPickupKey#0,"""$(0)이 $(1)번 정보 키를 주웠습니다."""
-TrialBeginMsg#0,"""장벽을 개방하기 위해 정보 키를 수집하라!"""
+TrialBeginMsg#0,"""장벽을 개방하기 위해 정보 키를<br>수집하라!"""
 TrialAbstract#0,"""열쇠를 $(0)개 모아 장벽을 해제하라!"""
 NpcComOnBegin#0,"""장벽 기동을 확인했습니다!<br>개방에는 정보 키가 필요합니다.<br>소탕하며 키를 모아 주세요!"""
 NpcComOnSuccess#0,"""/face2 장벽 개방을 확인했습니다!<br>아크스 여러분의 노력에 감사드립니다!"""

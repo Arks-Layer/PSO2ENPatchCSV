@@ -1,4 +1,4 @@
-IncidentName#0,"""용혈족 방어 위반"""
+IncidentName#0,"""용족 거점 방위대 돌파"""
 TrialBeginMsg#0,"""거점을 방어하는 모든 용족을 격파하라."""
 TrialAbstract#0,"""거점을 방어하는 모든 용족을 격파하라."""
 NpcComOnBegin#0,"""거점의 방위대인 모양이지만<br>다커의 영향을 받고 있습니다.<br>어쩔 수 없군요. 대응해 주세요."""

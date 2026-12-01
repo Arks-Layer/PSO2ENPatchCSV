@@ -1,5 +1,5 @@
 IncidentName#0,"""지구를 지켜라!"""
-TrialBeginMsg#0,"""제한 시간 안에 $(0)를 격퇴하고 지구를 지켜라!"""
+TrialBeginMsg#0,"""제한 시간 안에 $(0)를 격퇴하고 지구를<br>지켜라!"""
 TrialAbstract#0,"""지구를 지켜라!"""
 LineMsg_Time_60#0,"""지구 파괴까지 얼마 남지 않음!"""
 LineMsg_Time_120#0,"""지구 파괴까지 2분"""

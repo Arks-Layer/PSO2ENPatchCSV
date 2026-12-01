@@ -31,7 +31,7 @@ IncidentJsApcSuccessEvo#5,"""/ci2 1 좋아, 이걸로 끝이군.<br>좋은 데�
 IncidentJsApcBegin#6,"""/ci2 1 아, 아아!<br>정말 잘 와 주셨어요!<br>도와주세요, 살려 주세요!"""
 IncidentJsApcSuccess#6,"""/ci2 1 후... 어, 어떻게든 무사히<br>끝난 것 같아 다행이에요.<br>감사합니다. 살았어요."""
 IncidentJsApcFailure#6,"""으으... 선생님을 찾았을 뿐인데<br>왜 이런 일이...<br>먼저 후퇴할게요..."""
-IncidentJsApcBeginEvo#6,"""/ci4 1 이, 이 반응은... 증원!?<br>으으, 빨리 도망치고 싶어요...<br>그냥 도망가요..."""
+IncidentJsApcBeginEvo#6,"""/ci4 1 이, 이 반응은…… 적이 또 왔어요!?<br>으으, 빨리 도망가고 싶어요……<br>우리 그냥 도망가요……"""
 IncidentJsApcSuccessEvo#6,"""/ci2 1 후... 어, 어떻게든 무사히<br>끝난 것 같아 다행이에요.<br>감사합니다. 살았어요."""
 IncidentJsApcBegin#7,"""/ci2 1 정말 못 봐주겠네.<br>이미 발을 들였으니<br>조금은 도와줄게."""
 IncidentJsApcSuccess#7,"""/ci2 3 뭐, 이 정도려나.<br>나름 재미있게 즐겼어.<br>그럼 이만."""

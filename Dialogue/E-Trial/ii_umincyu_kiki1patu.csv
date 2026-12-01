@@ -10,7 +10,7 @@ NpcComOn3rd#0,"""/face1 완전히 삼켜져 버렸습니다.<br>어서 도와주
 NpcComOnBegin#1,"""/face1 포식당하는 원생 주민을 발견했다.<br>서둘서 구출하러 가도록."""
 NpcComOnSuccess#1,"""/face2 잘 해주었다 구출 완료다.<br>원생 주민도 감사하고 있군."""
 NpcComOnFailure#1,"""/face1 반응 소실인……가.<br>어쩔 수 없군 통상 임무로 돌아가라."""
-NpcComOn1st#1,"""/face1 원생 주민을 삼키고 있군……<br>그들의 회복하고 구출하라."""
+NpcComOn1st#1,"""/face1 원주민들을 삼키고 있어……<br>어서 회복시켜서 구해 줘."""
 NpcComOn2nd#1,"""/face3 칫……<br>상당히 삼켜져 버렸군.<br>서두르지 않으면 손 쓸 수 없게 된다."""
 NpcComOn3rd#1,"""/face3 ……완전히 삼켜지고 말았나<br>이대로는 위험하군……구출을 서둘러라."""
 NpcComOnBegin#2,"""/face1 크, 큰일이에요!<br>원생 주민이 징그러운 것에게<br>잡혀버렸어요! 구해주세요!"""

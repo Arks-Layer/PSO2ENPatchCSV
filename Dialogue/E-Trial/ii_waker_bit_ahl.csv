@@ -1,6 +1,6 @@
 IncidentName#0,"""판다지 비트를 파괴하라"""
-TrialBeginMsg#0,"""제한 시간 안에 판다지 비트를 모두 파괴하라"""
-TrialAbstract#0,"""제한 시간 안에 판다지 비트를 모두 파괴하라"""
+TrialBeginMsg#0,"""제한 시간 안에 판다지 비트를 모두<br>파괴하라"""
+TrialAbstract#0,"""제한 시간 안에 판다지 비트를 모두<br>파괴하라"""
 NpcComOnPreBegin#0,"""……기다려 주세요.<br>뭔가 상태가 이상합니다."""
 NpcComOnBegin#0,"""판다지 비트 출현<br>서둘러 파괴하여 주변 에너미에 대한<br>영향을 억제해주세요."""
 NpcComOnSuccess#0,"""판다지 비트의 파괴를 확인.<br>각 대원의 협력에 감사드립니다."""
