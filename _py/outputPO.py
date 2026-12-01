@@ -49,6 +49,10 @@ if sys.argv[1] == "en":
 	ENcheckForce = True
 itemlist = ["ui_accessories_text", "ui_charamake_parts"]
 allowed_badcheck = {
+	# Axis labels use the same Latin letters and punctuation in KO and EN.
+	("ui_charamake_text_reb", "Coordinate_X#0", "X: $(0)", "X：$(0)"),
+	("ui_charamake_text_reb", "Coordinate_Y#0", "Y: $(0)", "Y：$(0)"),
+	("ui_charamake_text_reb", "Coordinate_Z#0", "Z: $(0)", "Z：$(0)"),
 	# This Korean name call naturally matches EN; JP adds a small tsu for emphasis.
 	("st_065119", "st_065110_0640#0", "<%me>!", "<%me>っ！"),
 	("st_020790", "st_020790_0080#0", "<%me>!", "<%me>っ！"),
