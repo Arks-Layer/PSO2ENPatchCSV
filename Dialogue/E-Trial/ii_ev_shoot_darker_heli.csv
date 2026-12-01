@@ -1,7 +1,7 @@
 IncidentName#0,"""침식 전투기를 파괴하라"""
 TrialBeginMsg#0,"""다커에게 침식된 전투기를 파괴하라!"""
 EnemyAppearMsg#0,"""$(0) 방향에서 적이 나타났다!"""
-TrialEvolutionBeginMsg_ReLanding#0,"""수리가 끝날 때까지 전투기를 다시 지켜라!"""
+TrialEvolutionBeginMsg_ReLanding#0,"""수리가 끝날 때까지 전투기를 다시<br>지켜라!"""
 TrialEvolutionBeginMsg_ShootDarkerHeli#0,"""다커에게 침식된 전투기를 파괴하라!"""
 TrialAbstract#0,"""제한시간 안에<br>다커에게 침식된 전투기를 파괴하라"""
 NpcComOnBegin#0,"""/face3 아크스 전투기가 다커에게<br>침식당했다고…!?<br>칫, 성가시게 됐군."""

@@ -14,5 +14,5 @@ NpcComOnPreBegin#3,"""판다지 비트 파괴 확인.<br>……입니다만 다�
 NpcComOnBegin#3,"""긴급 통신.<br>새로운 적성 반응 접근<br>격파해주세요."""
 NpcComOnSuccess#3,"""목표를 격파.<br>훌륭한 대응이었습니다."""
 NpcComOnPreBegin#4,"""판다지 비트의 파괴 확인!<br>……응? 그런데 뭘까요 이 반응.<br>여러분 계속해서 주의해주세요."""
-NpcComOnBegin#4,"""긴급 통신입니다!<br>강력한 적성 반응 확인했습니다!<br>대응 잘 부탁드립니다!"""
+NpcComOnBegin#4,"""긴급 연락입니다!<br>새로운 적성 반응을 확인했습니다!<br>대응을 부탁드립니다!"""
 NpcComOnSuccess#4,"""적성 존재 반응 소실 확인!<br>수고하셨습니다!"""

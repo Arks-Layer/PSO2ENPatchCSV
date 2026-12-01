@@ -19,7 +19,7 @@ NpcComOnDownPB#1,"""$(0)의 부담이<br>한계에 도달했습니다. 다음 �
 NpcComOnBeginP1#1,"""$(0)의<br>서포트 파트너가<br>적성 존재의 습격을 받고 있습니다."""
 NpcComOnBeginP2#1,"""주변의 적성 존재를 제거하고<br>안전을 확보하세요."""
 NpcComOnFailureP#1,"""한계입니다.<br>$(0)을<br>강제 회수합니다."""
-NpcComOnBegin#2,"""<%me>!<br>근처에 교전 중인 아크스가 있습니다!<br>합류해 협력하여 적성 존재를 격퇴하세요!"""
+NpcComOnBegin#2,"""<%me>!<br>근처에 교전 중인 아크스가 있습니다!<br>합류해 협력하여 적성 존재를<br>격퇴하세요!"""
 NpcComOnSuccess#2,"""수고하셨습니다!<br>갑작스러운 공투였지만<br>연계가 아주 좋았어요!"""
 NpcComOnFailure#2,"""대상 아크스는 이쪽에서 회수합니다!<br><%me>!<br>남은 적성 존재를 격퇴해 주세요!"""
 NpcComOnDownA#2,"""협력 중인 아크스의 부담이 큽니다!<br>잘 지원해 주세요!"""
