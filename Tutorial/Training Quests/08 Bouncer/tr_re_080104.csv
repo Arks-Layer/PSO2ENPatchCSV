@@ -1,0 +1,4 @@
+train_title#0,"""과제 4: <yellow>파생공격 발동"""
+tut_title#0,"""파생공격에 관하여"""
+text100#0,"""- <%NormalAttack>로 통상공격<br>- 통상공격 중 <%WeaponAction>로<br>\u3000무기액션"""
+text100_3b#0,"""- <%NormalAttack>로 통상공격<br>- 통상공격 중 <%MainPaletteC>로<br>\u3000무기액션"""
