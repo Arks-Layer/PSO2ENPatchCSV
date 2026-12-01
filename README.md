@@ -8,6 +8,20 @@ PSO2 한국어 저장소에 오신 것을 환영합니다!
 
 이 저장소는 PSO2 게임 텍스트를 일본어에서 한국어로 번역하기 위해 만들어졌습니다.
 
+## 클래식 KO 로컬 CI
+
+클래식 `KO` 워크트리에서 다음 명령을 실행하면 PR을 열기 전에 `.circleci/config.yml`의 빌드 단계를 Ubuntu에서 검사할 수 있습니다.
+
+```powershell
+wsl -d Ubuntu-24.04 -- python3 _tools/local_ci.py
+```
+
+Ubuntu 터미널에서는 `python3 _tools/local_ci.py`를 실행합니다. 처음 설정하는 Ubuntu에는 `git`, `python3-yaml`, `parallel`, `rsync`, `binutils`, `util-linux`가 필요합니다. 업스트림을 가져오려면 인터넷 연결이 필요합니다.
+
+기본 검사는 현재 수정, 삭제 및 새 파일을 임시 Linux 체크아웃에 반영합니다. Git이 무시한 파일과 추적되지 않은 `_local_/` 작업 자료는 제외합니다. 커밋할 내용만 검사하려면 파일을 스테이징한 뒤 같은 명령 끝에 `--staged`를 붙이세요.
+
+실패하면 첫 실패 단계와 로그 경로를 표시하고 오류 코드로 종료합니다. 단계별 로그와 생성된 PO, CSV, 커버리지 파일은 `_local/circleci/` 아래 실행별 폴더에 저장합니다.
+
 ## 도와주기
 ### 시작하기에 앞서/도와주는 방법
 
