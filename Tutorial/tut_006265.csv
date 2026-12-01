@@ -1,2 +1,2 @@
 Title#0,"""서브 팔레트 교체"""
-text0001#0,"""\""서브 팔레트\""도 여러 팔레트를 교체해 이용할 수 있습니다.<br>메인 팔레트를 (<%PaletteReverse><pict 4space>또는<pict 4space><%PaletteForce>)로 표시한 뒤,<br>아래 조작으로 교체할 수 있습니다.<br><br>・서브 팔레트를 표시: <%SubPaletteLeft><pict 4space>또는<pict 4space><%SubPaletteRight><br>・서브 팔레트를 교체: <%PaletteReverse><pict 4space>또는<pict 4space><%PaletteForce><pict 4space>로 이동<br>・서브 팔레트를 결정: 결정(교체): <%Decide>"""
+text0001#0,"""\""서브 팔레트\""도 여러 팔레트를 바꿔 가며 사용할 수 있습니다.<br><%PaletteReverse><pict 4space> 또는 <pict 4space><%PaletteForce>로 메인 팔레트를 연 뒤<br>다음과 같이 서브 팔레트를 교체하세요.<br><br>서브 팔레트 열기: <%SubPaletteLeft><pict 4space> 또는 <pict 4space><%SubPaletteRight><br>원하는 팔레트로 이동: <%PaletteReverse><pict 4space> 또는 <pict 4space><%PaletteForce><pict 4space><br>선택한 팔레트로 교체: <%Decide>"""
