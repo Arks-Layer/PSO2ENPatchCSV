@@ -53,7 +53,12 @@ allowed_badcheck = {
 	("ui_charamake_text_reb", "Coordinate_X#0", "X: $(0)", "X：$(0)"),
 	("ui_charamake_text_reb", "Coordinate_Y#0", "Y: $(0)", "Y：$(0)"),
 	("ui_charamake_text_reb", "Coordinate_Z#0", "Z: $(0)", "Z：$(0)"),
-	# This Korean name call naturally matches EN; JP adds a small tsu for emphasis.
+	# Name-only exclamations in KO can have the same spelling as EN.
+	("st_051040", "st_051040_0140#0", "<%me>!", "<%me>！"),
+	("st_051080", "st_051080_0010#0", "<%me>!?", "<%me>！？"),
+	("st_056150", "st_056150_0210#0", "SORO!", "ＳＯＲＯーッ！"),
+	("st_058185", "st_058180_0590#0", "<%me>!", "<%me>っ！"),
+	("st_058187", "st_058180_0590#0", "<%me>!", "<%me>っ！"),
 	("st_065119", "st_065110_0640#0", "<%me>!", "<%me>っ！"),
 	("st_020790", "st_020790_0080#0", "<%me>!", "<%me>っ！"),
 	("un_025000", "un_025000_0010#0", "……<%me>", "……<%me>君"),
