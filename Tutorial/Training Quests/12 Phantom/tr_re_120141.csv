@@ -1,0 +1,5 @@
+train_title#0,"""과제 5: <yellow>카타나의 시프트 PA에서 기본 PA로 이어지는<br>연속 공격을 3회 반복하기"""
+tut_title#0,"""시프트 PA를 사용한 연속 공격"""
+text100#0,"""- <%WeaponAction>에서 무기 액션을 사용하고<br>\u3000<%PhotonArts>에서 PA를 발동<br>\u3000그 후 이어서 PA를 발동시키기"""
+text100_3b#0,"""- <%MainPaletteC>로 무기 액션을 사용한 뒤<br>\u3000<%PhotonArts>로 PA 발동<br>\u3000그 후 이어서 PA를 발동시키기"""
+tut_win_text100#0,"""***에 대해 설명하겠습니다."""

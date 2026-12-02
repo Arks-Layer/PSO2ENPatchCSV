@@ -1,10 +1,10 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
-import codecs
 import csv
 import os
 import sys
 import unicodedata
+from export_rows import aligned_values, readcsv
 
 if len(sys.argv) == 2:
 	sys.exit(os.EX_NOINPUT)
@@ -70,20 +70,6 @@ allowed_badcheck = {
 }
 
 
-def readcsv(path):
-	with codecs.open(path, encoding="utf-8") as handle:
-		return list(csv.reader(handle, strict=True))
-
-
-def gettext(rows, index, fallback_rows):
-	if index >= len(rows):
-		return fallback_rows[index][1][1:-1]
-	row = rows[index]
-	if len(row) <= 1:
-		return fallback_rows[index][1][1:-1]
-	return row[1][1:-1]
-
-
 for i in sys.argv[2:]:
 	w = i.replace("JP/", "WC/")
 	e = i.replace("JP/", "EN/")
@@ -114,14 +100,14 @@ for i in sys.argv[2:]:
 		#	ENcheck = True
 		#if ENcheck and JPcheck:
 		#	continue
-	for x, row in enumerate(JPCSV):
+	for row, en_value, wc_value in zip(JPCSV, aligned_values(JPCSV, ENCSV, i), aligned_values(JPCSV, WCCSV, i)):
 		ID = row[0]
 		POID = poformat(ID)
-		JP = JPCSV[x][1][1:-1]
+		JP = row[1][1:-1]
 		POJP = poformat(JP)
-		EN = gettext(ENCSV, x, JPCSV)
+		EN = en_value[1:-1]
 		POEN = poformat(EN)
-		WC = gettext(WCCSV, x, JPCSV)
+		WC = wc_value[1:-1]
 		POWC = poformat(WC)
 		POWCF = POWC.replace("　", " ")
 		#white-space

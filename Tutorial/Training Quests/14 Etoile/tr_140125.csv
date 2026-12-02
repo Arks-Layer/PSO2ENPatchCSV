@@ -1,0 +1,8 @@
+name01#0,"""시에라"""
+11_voice_train_04005#0,"""완드의 무기 액션에는<br>두 가지 기능이 있습니다. 우선<br><red>「포커스」<c>를 사용해 봅시다!"""
+text02#0,"""<red>PA 중 무기 액션<c>을 사용해<br>적중 범위를 좁혀 위력을 높일 수<br>있습니다! 한번 해봅시다!"""
+text101#0,"""과제 1: <yellow>PA의 위력 강화<br>부분을 에너미에게 맞히기<c>"""
+train_title#0,"""과제 1: <yellow>PA의 위력 강화 부분을 에너미에게 맞히기<c>"""
+tut_title#0,"""포커스 PA에 대하여"""
+text100#0,"""- <%WeaponAction>과<%PhotonArts>로 포톤 아츠 발동<br>- 하얀 가이드에 맞춰<br>\u3000무기 액션<%PhotonArts> 사용"""
+text100_3b#0,"""- <%PhotonArts>로 PA 발동<br>- 하얀 가이드에 맞춰<br>\u3000무기 액션<%MainPaletteC> 사용"""

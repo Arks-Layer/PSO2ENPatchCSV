@@ -1,0 +1,4 @@
+train_title#0,"""과제 4: <yellow>트윈 머신 건의 재장전을 2초간 성공시키기"""
+tut_title#0,"""재장전에 대하여"""
+text100#0,"""- <%WeaponAction>으로 무기 액션을 2초간 수행"""
+text100_3b#0,"""- <%MainPaletteC>로 무기 액션을 2초간 수행"""

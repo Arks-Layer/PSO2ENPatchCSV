@@ -1,0 +1,2 @@
+name01#0,"""아이템 팩에 대하여"""
+whelp_inventory01#0,"""<yellow>【아이템 팩에 대하여】<c><br><br>\u3000보유한 아이템을 확인하거나<br>사용, 버릴 수 있습니다.<br><br><br><yellow>【아이템 상세 창에 대하여】<c><br><br>\u3000선택 중인 아이템에 관한<br>상세 정보가 표시됩니다.<br>\u3000무기와 유닛은 상세 정보가<br>3페이지까지 존재하지만,<br>\u3000<%NextTabDetails>을 누르면 다음 페이지를<br>표시할 수 있습니다.<br><br>\u3000【온라인 매뉴얼 설명 페이지 URL】<br>\u3000<&URL pso2_players_manual_preparations_equipment>"""
