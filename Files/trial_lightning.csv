@@ -1,6 +1,8 @@
 TrialName#0,"""強雷域エネミー討伐"""
 TrialBeginMsg#0,"""特異現象下でエネミーを撃破せよ！<br>トライアル成功時：“$(0)”獲得"""
 TrialAbstract#0,"""$(0)を倒す<br>獲得能力強化：<br>$(1)"""
+TrialBeginMsg_NoBuff#0,"""特異現象下でエネミーを撃破せよ！"""
+TrialAbstract_NoBuff#0,"""$(0)を倒す"""
 NpcComOnBegin#0,"""大型エネミーの反応を確認。<br>同時に、強雷も発生。警戒してください。"""
 NpcComOnBegin2#0,"""関連は不明ですが、天候が変化しています。<br>落雷に注意してください！"""
 NpcComOnSuccess#0,"""エネミーの殲滅を確認。"""
