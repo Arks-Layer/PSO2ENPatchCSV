@@ -1,6 +1,8 @@
 TrialName#0,"""강뢰역 에너미 토벌"""
 TrialBeginMsg#0,"""특이 현상이 일어난 곳에서 에너미를 처치하라!<br>트라이얼 성공 시: \""$(0)\"" 획득"""
 TrialAbstract#0,"""$(0) 처치하기<br>획득할 능력 강화:<br>$(1)"""
+TrialBeginMsg_NoBuff#0,"""특이 현상이 일어나는 동안 에너미를 격파하라!"""
+TrialAbstract_NoBuff#0,"""$(0) 쓰러뜨리기"""
 NpcComOnBegin#0,"""대형 에너미 반응을 확인했습니다.<br>강한 번개도 치고 있습니다. 주의하세요."""
 NpcComOnBegin2#0,"""관련이 있는지는 모르겠지만 날씨가 변하고 있습니다.<br>낙뢰를 조심하세요!"""
 NpcComOnSuccess#0,"""에너미 섬멸을 확인했습니다."""
