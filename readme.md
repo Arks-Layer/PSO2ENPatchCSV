@@ -3,59 +3,66 @@
 </p>
 
 # NGS Thai Patch (NEKO★FAMILY X tweaker)
-ยินดีต้อนรับสู่โปรเจกต์แปลภาษาไทยสำหรับเกม Phantasy Star Online 2: New Genesis (NGS) โดยความร่วมมือของทีม NEKO★FAMILY และเครื่องมือจาก Arks-Layer
 
-Current status of tests and checks: [![CircleCI](https://circleci.com/gh/Arks-Layer/PSO2ENPatchCSV/tree/EN_Reboot.svg?style=svg)](https://circleci.com/gh/Arks-Layer/PSO2ENPatchCSV/tree/EN_Reboot)
+ยินดีต้อนรับสู่โปรเจกต์แปลภาษาไทยสำหรับเกม **Phantasy Star Online 2: New Genesis (NGS)** เวอร์ชันญี่ปุ่น ภายใต้ความร่วมมือระหว่าง **NEKO★FAMILY** และเครื่องมือจาก **Arks-Layer (PSO2 Tweaker)** เพื่อช่วยให้ผู้เล่นชาวไทยเข้าถึงเนื้อเรื่องและระบบต่างๆ ภายในเกมได้ง่ายยิ่งขึ้น
 
-โปรเจกต์นี้มีวัตถุประสงค์เพื่อแปลเนื้อหาภายในเกมจากภาษาญี่ปุ่น/อังกฤษเป็นภาษาไทย เพื่อให้ผู้เล่นชาวไทยสามารถสนุกกับเนื้อเรื่องและระบบต่างๆ ของเกมในเวอร์ชันญี่ปุ่นได้อย่างเข้าใจและมีความสุขมากที่สุด
-
----
-
-## 🇹🇭 Thai Translation Team (NEKO★FAMILY)
-รายชื่อผู้จัดทำและสนับสนุนหลักของโปรเจกต์เวอร์ชันภาษาไทย:
-
-* **@พรานหม่อง (NEKO★FAMILY - SHIP4 JP)**
-    * *Support:* Project Director / Coding / Tester / แปล UI / เนื้อเรื่อง
-* **@Patternman (Arcane Symbol - SHIP4 JP)**
-    * *Support:* แปล UI
-* **@! サーティアラー ! (ต่าย) (Our Edge - SHIP4 JP)**
-    * *Support:* แปล Class skill
-* **Yura27B (Gemma3)**
-    * *Support:* ผู้ช่วย AI ในการตรวจสอบและเรียบเรียงข้อมูล
+- **Branch `TH_Reboot`**: ไฟล์แปลสำหรับ **PSO2: New Genesis (NGS)**
+- **Branch `TH`**: ไฟล์แปลสำหรับ **PSO2 Classic**
+- **สถานะการตรวจสอบ (CI)**: [![CircleCI](https://circleci.com/gh/Arks-Layer/PSO2ENPatchCSV/tree/TH_Reboot.svg?style=svg)](https://circleci.com/gh/Arks-Layer/PSO2ENPatchCSV/tree/TH_Reboot)
 
 ---
 
-## Contributions (การร่วมสนับสนุน)
-### Getting Started (เริ่มต้นช่วยงานแปล)
-สำหรับผู้ที่ต้องการช่วยงานแปล สามารถอ่านคู่มือการใช้งานเบื้องต้นได้ที่ [available here].
+## 💬 การติดตั้งและติดตามแพตช์
 
-### Reporting Issues (การแจ้งปัญหา)
-หากพบคำแปลผิด บั๊ก หรือข้อความแสดงผลผิดปกติ สามารถแจ้งได้ตามช่องทางนี้ครับ:
+สามารถดูข้อมูลการใช้งานและติดตามอัปเดตล่าสุดได้ที่ **[Discord NEKO★FAMILY](https://discord.gg/fkjXW9AJ6a)** ในหมวดหมู่ **NEKO★FAMILY X tweaker**
 
-1.  **สำหรับผู้ใช้งานทั่วไป (ไทย):** หากพบภาษาไทยผิดพลาดหรืออ่านไม่รู้เรื่อง แจ้งโดยตรงได้ที่ **Discord NEKO★FAMILY** [https://discord.gg/fkjXW9AJ6a] ในห้อง `#แจ้งปัญหาการแปล`
-2.  **GitHub Issues:** ส่งเรื่องผ่านระบบ GitHub โดยใส่ชื่อ Branch นำหน้า เช่น `TH_Reboot: [ชื่อปัญหา]`
-3.  **Discord (Global):** สำหรับผู้ที่สื่อสารภาษาอังกฤษได้ สามารถแจ้งที่ [Phantasy Star Fleet Discord Server] ช่อง `#translation-reporting` (ต้องมี Role JP)
+- **ข้อตกลงและวิธีติดตั้ง:** `#eula-ข้อตกลงการใช้งาน` และ `#วิธีการลงแพทไทย`
+- **อัปเดตแพตช์และทริคเพิ่มเติม:** `#ติดตามแพท`, `#tweaker-patch` และ `#tips`
 
-### Notice (ข้อควรระวัง)
-* การแปลไฟล์ในโฟลเดอร์ `/Files/` **ต้อง** [ย้ายไฟล์ไปที่โฟลเดอร์ Translated](https://github.com/blog/1436-moving-and-renaming-files-on-github) ก่อนเริ่มแปลเสมอ
-* รักษารูปแบบเครื่องหมายคำพูดสามอัน (`"""`) และแก้ไขเฉพาะข้อความข้างในเท่านั้น
-* อ่านแนวทางการแปลและข้อควรจำได้ที่หน้า **[Wiki]**
+> [!NOTE]
+> กรุณาอ่าน `#eula-ข้อตกลงการใช้งาน` และทำตามขั้นตอนล่าสุดใน `#วิธีการลงแพทไทย` ก่อนเริ่มใช้งานครับ
 
 ---
 
-## Special Thanks (ผู้มีพระคุณและผู้ริเริ่ม)
-โปรเจกต์นี้เกิดขึ้นได้ด้วยการวางรากฐานและเครื่องมือที่ยอดเยี่ยมจากทีมงานอาสาสมัครต้นฉบับ:
+## 🐛 การแจ้งปัญหา (Reporting Issues)
 
-- **Arks-Layer Team**
-- CAAAAAAAAAAAW
-- Blead
-- frey
+หากพบคำแปลผิด บั๊ก หรือข้อความแสดงผลผิดปกติ สามารถแจ้งได้ตามช่องทางต่อไปนี้:
 
-และสมาชิกทุกคนใน Arks-Layer ที่เปิดโอกาสให้เราได้พัฒนาโปรเจกต์ภาษาไทยต่อยอดจากฐานข้อมูลนี้
+1. **Discord NEKO★FAMILY (แนะนำสำหรับผู้เล่นไทย):** แจ้งโดยตรงที่ห้อง `#แจ้งปัญหางานแปล` ใน **[Discord NEKO★FAMILY](https://discord.gg/fkjXW9AJ6a)** *(แนะนำให้แนบภาพหน้าจอและจุดที่พบเพื่อให้แก้ไขได้เร็วขึ้น)*
+2. **GitHub Issues:** เปิด Issue โดยระบุชื่อ Branch นำหน้า เช่น `TH_Reboot: [รายละเอียดปัญหา]`
+3. **Discord (Global):** สำหรับผู้ที่สื่อสารภาษาอังกฤษได้ สามารถแจ้งที่ [Phantasy Star Fleet Discord Server] ช่อง `#translation-reporting` *(ต้องมี Role JP)*
 
-ありがとう～ (*＾▽＾)／
+---
 
-[Files]: https://github.com/Arks-Layer/PSO2ENPatchCSV/tree/EN_Reboot/Files
+## 🤝 ร่วมช่วยงานแปล (Contributions)
+
+ผู้ที่สนใจร่วมช่วยแปลหรือแก้ไขคำแปล สามารถอ่านคู่มือเริ่มต้นได้ที่ [How to contribute] และดูแนวทางการทำงานเพิ่มเติมที่หน้า [Wiki]
+
+### ขั้นตอนการส่ง Pull Request (สำหรับผู้ใช้ Git)
+
+1. **Fork** repository นี้ไปยังบัญชี GitHub ของคุณ
+2. **Clone** และสร้าง Branch ใหม่จาก `TH_Reboot` *(หรือ `TH` สำหรับ PSO2 Classic)*:
+   ```bash
+   git clone -b TH_Reboot https://github.com/<your-username>/PSO2ENPatchCSV.git
+   cd PSO2ENPatchCSV
+   git checkout -b th/ชื่อ-branch-งานที่แก้
+   ```
+3. **ย้ายและแปลไฟล์ CSV:** หากไฟล์ยังอยู่ใน `Files/` ให้ย้ายไปที่ `Translated/` ก่อนแก้ไข *(เช่น `git mv Files/... Translated/...`)*
+4. **Commit และ Push** ขึ้น Fork ของคุณ:
+   ```bash
+   git add .
+   git commit -m "TH_Reboot: สรุปสิ่งที่แปลหรือแก้ไข"
+   git push origin th/ชื่อ-branch-งานที่แก้
+   ```
+5. เปิด **Pull Request** บน GitHub โดยเลือก **Base branch เป็น `TH_Reboot`** *(ระวังอย่าเลือกเป็น `EN` หรือ `EN_Reboot`)* และตรวจสอบให้ผ่านสถานะ CircleCI
+
+> [!IMPORTANT]
+> **ข้อควรระวังก่อนแก้ไขไฟล์**
+> - การแปลไฟล์ที่อยู่ในโฟลเดอร์ [`Files/`] **ต้องย้ายไฟล์ไปไว้ในโฟลเดอร์ `Translated/` ก่อนเริ่มแปลเสมอ** ([วิธี Move ไฟล์บน GitHub](https://github.com/blog/1436-moving-and-renaming-files-on-github))
+> - รักษารูปแบบเครื่องหมายคำพูดสามอัน (`"""`) รวมถึงแท็กและตัวแปรภายในเกมไว้เหมือนเดิม โดยแก้ไขเฉพาะข้อความด้านในเท่านั้น
+> - ตรวจสอบให้แน่ใจว่าไฟล์ผ่านการตรวจสอบของ CI และส่ง Pull Request ไปยัง Branch ที่ถูกต้อง (`TH_Reboot` สำหรับ NGS)
+
+[`Files/`]: https://github.com/Arks-Layer/PSO2ENPatchCSV/tree/TH_Reboot/Files
 [Phantasy Star Fleet Discord Server]: https://discord.gg/pso2
 [Wiki]: https://github.com/Arks-Layer/PSO2ENPatchCSV/wiki
-[available here]: https://github.com/Arks-Layer/PSO2ENPatchCSV/wiki/How-to-contribute
+[How to contribute]: https://github.com/Arks-Layer/PSO2ENPatchCSV/wiki/How-to-contribute
