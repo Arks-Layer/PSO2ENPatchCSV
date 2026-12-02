@@ -1,5 +1,5 @@
 TrialName#0,"""폭풍 속 에너미 토벌"""
-TrialBeginMsg#0,"""특이 기상 하에서 에너미를 격파하라!"""
+TrialBeginMsg#0,"""특수한 기상 조건에서 에너미를 격파하라!"""
 TrialAbstract#0,"""에너미 토벌"""
 NpcComOnForetaste#0,"""/voice11_voice_navi001_trial_0001_001 근처에 대형 에너미 반응이 있습니다!<br>또 국지적으로 대기 상태가 불안정한 듯해요. 경계해 주세요!"""
 NpcComOnSuccess#0,"""/voice11_voice_navi001_trial_0001_009 에너미 섬멸을 확인했습니다!<br>협력해 주셔서 감사합니다."""

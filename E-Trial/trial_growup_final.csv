@@ -1,5 +1,5 @@
 TrialName_1Enemy#0,"""기침의 $(0) 토벌"""
-TrialBeginMsg_1Enemy#0,"""출현한 $(0)를 처치하라!"""
+TrialBeginMsg_1Enemy#0,"""토벌 대상 $(0) 출현! 쓰러뜨려라!"""
 TrialAbstract_1Enemy#0,"""기침의 $(0) 처치하기"""
 Growup_EnemyBuff_1#0,"""/atime5 \""기침의\"" 이명이 붙은 에너미의 능력 강화<br>$(0)"""
 Growup_EnemyBuff_2#0,"""/atime5 \""기침의\"" 이명이 붙은 에너미의 능력 강화<br>$(0)<br>$(1)"""

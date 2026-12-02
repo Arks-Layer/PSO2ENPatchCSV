@@ -1,6 +1,6 @@
 # KO_Reboot CircleCI
 
-`gesori-pro/PSO2ENPatchCSV`의 `KO_Reboot` 브랜치를 검사하고 번역 작업용 결과물을 생성한다.
+`Arks-Layer/PSO2ENPatchCSV`의 `KO_Reboot` 브랜치를 검사하고 번역 작업용 결과물을 생성한다.
 설정 파일은 `.circleci/config.yml`이다.
 
 ## 실행 범위
@@ -37,18 +37,29 @@ PSO2 형식, 명령어 사용과 번역률을 검사한다.
 설정에 해당 단계가 있어도 실제 폰트·한글 렌더링·표시 폭을 검사한 것으로 간주하지 않는다.
 길이 검사와 실제 게임 화면 확인은 별도로 진행한다.
 
-## CircleCI 연결
+## 기호와 고정 서식 보존
 
-1. [CircleCI](https://app.circleci.com/)에 해당 GitHub 저장소를 관리할 수 있는 계정으로 로그인한다.
-2. 프로젝트를 생성하거나 기존 프로젝트를 열어 `gesori-pro/PSO2ENPatchCSV`를 연결한다.
-3. 기존 설정 파일을 사용하도록 선택하고 설정 브랜치를 `KO_Reboot`, 경로를 `.circleci/config.yml`로 지정한다.
-   새 설정 파일이나 별도 설정 브랜치를 자동 생성하는 옵션은 사용하지 않는다.
-4. 저장소 변경을 받는 트리거가 연결되어 있는지 확인한다. 설정 파일의 워크플로 필터는 `KO_Reboot`만 허용한다.
-5. 수정된 설정이 원격 `KO_Reboot`에 반영된 후 첫 실행에서 `build` 상태와 Artifacts를 확인한다.
+PSO2와 NGS 모두 기호만 있는 대사, 태그·변수로 구성된 표시 서식,
+원문을 유지하는 영문·숫자 식별명은 같은 key의 JP 값을 그대로 보존한다.
+`KO`는 `JP`, `KO_Reboot`는 `JP_Reboot`를 참조한다.
+전각·반각, 공백, 문장부호와 말줄임표의 개수, 태그·변수의 순서를 바꾸지 않는다.
+이 원칙은 일반적인 콜론·공백·말줄임표 정리 규칙보다 우선한다.
 
-GitHub App의 저장소 접근 권한을 새로 허용해야 하거나 서비스 이용 약관 동의가 필요하면
-계정 소유자가 화면의 권한·약관을 확인하고 완료한다.
-설정 파일의 로컬 수정만으로 원격 프로젝트가 연결되거나 CI가 활성화되지는 않는다.
+예: `ＭＨＦ２`, `LP＋$(0)`, `$(0)：$(1)`, `CV：$(0)`, `NEW RECORD！`, `………。`.
+
+## CircleCI 프로젝트
+
+Arks-Layer 조직의 기존 [PSO2ENPatchCSV 프로젝트](https://app.circleci.com/pipelines/github/Arks-Layer/PSO2ENPatchCSV)를 사용한다.
+개인 포크에 별도 프로젝트를 연결할 필요는 없다.
+
+1. Arks-Layer 저장소의 `KO_Reboot`에 `.circleci/config.yml`을 반영한다.
+2. 기존 GitHub 푸시 트리거가 변경된 브랜치의 설정을 읽어 실행한다.
+   이 파일의 워크플로 필터는 `KO_Reboot`만 허용한다.
+3. Arks-Layer 프로젝트에서 브랜치와 커밋을 확인하고 `build` 상태와 Artifacts를 확인한다.
+
+`Config version 2 has reached end of life` 오류가 남아 있다면 실행의 커밋과
+설정 소스를 확인한다. 과거 커밋의 재실행은 과거 설정을 사용하므로,
+`version: 2.1`이 반영된 최신 `KO_Reboot`의 새 실행을 확인해야 한다.
 
 ## 설정 검증
 
