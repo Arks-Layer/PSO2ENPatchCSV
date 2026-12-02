@@ -1,6 +1,8 @@
 TrialName#0,"""Enemy Storm"""
 TrialBeginMsg#0,"""Defeat the enemy amidst the unusual weather!<br>Success earns \""$(0)\"""""
 TrialAbstract#0,"""Defeat $(0)<br>Buff earned for success:<br>$(1)"""
+TrialBeginMsg_NoBuff#0,"""特異現象下でエネミーを撃破せよ！"""
+TrialAbstract_NoBuff#0,"""$(0)を倒す"""
 NpcComOnBegin#0,"""Picking up massive enemy signal. Also detecting a powerful lightning frequency. Please be cautious."""
 NpcComOnBegin2#0,"""The weather is changing, cause unknown. Watch out for lightning!"""
 NpcComOnSuccess#0,"""Enemy subjugation confirmed."""
