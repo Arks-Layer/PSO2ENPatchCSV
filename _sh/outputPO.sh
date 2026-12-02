@@ -1,6 +1,7 @@
 #!/bin/bash
 set -euo pipefail
 PWDC="$(pwd -P)"
+export PSO2_EXPORT_REPO="$PWDC"
 rm -rf /tmp/PSO2ENPatchCSV.outputPO
 mkdir -p /tmp/PSO2ENPatchCSV.outputPO
 JP="upstream/JP"
