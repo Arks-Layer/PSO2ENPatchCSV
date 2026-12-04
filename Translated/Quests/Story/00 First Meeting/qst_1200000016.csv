@@ -1,6 +1,6 @@
-name010#0,"""มาน่อน (Manon)"""
+name010#0,"""Manon"""
 text010#0,"""อย่าละสายตาจากศัตรูล่ะ"""
-text020#0,"""ใช้ Photon Art หรือ Technique เป็นรึเปล่า?"""
+text020#0,"""เธอใช้ Photon Art<br>หรือ Technique เป็นรึเปล่า?"""
 Text_NormalAttack#0,"""โจมตีปกติ: """
 Button_NormalAttack#0,"""<%NormalAttack>"""
 Text_PA#0,"""Photon Art (PA): """

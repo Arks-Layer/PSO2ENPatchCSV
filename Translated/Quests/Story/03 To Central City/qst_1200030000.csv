@@ -1,4 +1,4 @@
-name010#0,"""มาน่อน (Manon)"""
-text010#0,"""ศัตรูกำลังเสียขบวน จัดการพวกมันด้วย Dash Attack ซะ!"""
+name010#0,"""Manon"""
+text010#0,"""ศัตรูกำลังเสียขบวน...<br>จัดการพวกมันด้วย “Dash Attack” กันเถอะ"""
 Text_DA#0,"""Dash Attack"""
-Button_DA#0,"""กด <%NormalAttack> ขณะกำลังแดช (Dash)"""
+Button_DA#0,"""กด <%NormalAttack> ขณะกำลัง Dash"""
