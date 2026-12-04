@@ -1,5 +1,5 @@
 TrialName_1Enemy#0,"""ปราบปราม $(0)"""
-TrialBeginMsg_1Enemy#0,"""กำจัด $(0)!"""
+TrialBeginMsg_1Enemy#0,"""กำจัด $(0) ที่ปรากฏออกมา!"""
 TrialAbstract_1Enemy#0,"""กำจัด $(0)"""
 TrialName_Multi#0,"""ปราบปรามศัตรู"""
 TrialBeginMsg_Multi#0,"""กำจัดศัตรูที่ปรากฏตัวออกมา"""
