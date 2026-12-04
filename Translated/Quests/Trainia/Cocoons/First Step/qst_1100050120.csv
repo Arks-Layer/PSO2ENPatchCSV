@@ -1,6 +1,6 @@
 name010#0,"""Guiden"""
 name020#0,"""Bruder"""
-text010#0,"""ลองใช้ Photon Blast ของคุณดูสิ"""
+text010#0,"""ลองใช้ “Photon Blast” ดูสิ"""
 Text_SubPallet1#0,"""เลือกจาก Subpalette:"""
 Text_SubPallet2#0,"""เปิดใช้งานจาก Subpalette:"""
 Button_SubPallet1#0,"""<%SubPaletteLeft>/<%SubPaletteRight>"""

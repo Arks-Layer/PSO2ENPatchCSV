@@ -1,6 +1,6 @@
 name010#0,"""Guiden"""
 name020#0,"""Bruder"""
-text010#0,"""เอาล่ะ ดูเหมือนคุณจะพร้อมแล้ว ใช้ Photon Blast ของคุณโจมตีเป้าหมายฝึกซ้อมนั่นสิ"""
+text010#0,"""เอาล่ะ ดูเหมือนจะพร้อมแล้วสินะ<br>ปลดปล่อย Photon Blast ใส่เป้าหมายฝึกซ้อมนั่นเลย"""
 Text_SubPallet1#0,"""เลือกจาก Subpalette:"""
 Text_SubPallet2#0,"""เปิดใช้งานจาก Subpalette:"""
 Button_SubPallet1#0,"""<%SubPaletteLeft>/<%SubPaletteRight>"""

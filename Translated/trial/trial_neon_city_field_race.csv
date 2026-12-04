@@ -1,5 +1,5 @@
 TrialName#0,"""สะสม Star Rappy Twinkle"""
 TrialBeginMsg#0,"""วิ่งไปรอบๆ Neon City<br>แล้วสะสม Star Rappy Twinkle!"""
 TrialAbstract#0,"""รวบรวม Star Rappy Twinkles ให้ได้มากที่สุด<br>ภายในเวลาที่กำหนด"""
-TrialSuccessPersonalMsg#0,"""Trial '$(0)' สำเร็จ"""
-TrialSuccessExtendMsg#0,"""Trial '$(0)' สำเร็จ"""
+TrialSuccessPersonalMsg#0,"""Trial “$(0)” สำเร็จ"""
+TrialSuccessExtendMsg#0,"""Trial “$(0)” สำเร็จ"""

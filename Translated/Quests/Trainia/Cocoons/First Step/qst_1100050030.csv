@@ -1,6 +1,6 @@
 name010#0,"""Guiden"""
 name020#0,"""Bruder"""
-text010#0,"""ทำได้ดีมาก ต่อไป ลองไปจากที่สูงแห่งหนึ่งไปยังอีกที่หนึ่งด้วย Photon Glide"""
+text010#0,"""ทำได้ดีมาก<br>ต่อไปคือการเคลื่อนที่สู่ที่สูงโดยใช้ “Photon Glide”"""
 Text_Glide#0,"""Glide:"""
 Text_Glide_Release#0,"""ยกเลิก Glide:"""
 Button_Glide_01#0,"""ระหว่าง Double-Jump ให้กด <%Jump>"""
