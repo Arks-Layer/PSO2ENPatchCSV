@@ -22,7 +22,7 @@ Achievements_Details_Rewind_Condition#0,"""เงื่อนไขการร�
 Achievements_Details_Rewind_Condition_Account#0,"""1 ครั้งต่อบัญชี"""
 Achievements_Details_Rewind_Condition_Character#0,"""1 ครั้งต่อตัวละคร"""
 Achievements_Details_Overview#0,"""ภาพรวม"""
-Achievements_Details_Overview_Template#0,"""เมื่อปลดล็อกฉายาแล้ว จะสามารถตั้งค่าฉายา<br>【 $(0) 】<br>บน ARKS Card ของคุณได้"""
+Achievements_Details_Overview_Template#0,"""เมื่อปลดล็อกฉายาแล้ว จะสามารถตั้งค่าฉายา<br>“$(0)”<br>บน ARKS Card ของคุณได้"""
 Achievements_Details_Reward#0,"""รางวัล"""
 Achievements_Details_NoReward#0,"""ไม่มีไอเทมรางวัล"""
 Achievements_Basic_Info#0,"""ข้อมูลพื้นฐาน"""
