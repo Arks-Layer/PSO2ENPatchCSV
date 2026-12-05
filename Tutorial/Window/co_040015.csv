@@ -1,0 +1,3 @@
+Title#0,"""『무기 액션』에 대하여"""
+text01#0,"""『무기 액션』에 대해 설명합니다.<br><br><%WeaponAction> 버튼을 누르면 무기마다 설정된<br>무기 액션을 합니다."""
+text02#0,"""택트의 무기 액션은<br><%WeaponAction><c 00ffff>을 누르고 있는 동안<br>무기 팔레트를 보조 팔레트로 전환하는<c> 기능입니다.<br><br>보조 팔레트로 전환한 상태에서 <%NormalAttack>을 누르면<br>「<yellow>＊＊＊＊＊＊＊<c>」를 발동할 수 있습니다.<br><yellow><br>※<c><%WeaponAction><yellow>을 이용한 팔레트 전환 방식은<br>　옵션의 기능 설정에서 변경할 수 있습니다.<c>"""
